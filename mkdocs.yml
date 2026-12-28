@@ -1,0 +1,4 @@
+site_name: "teste"
+site_description: "teste de arquitetura"
+plugins:
+  - techdocs-core
