@@ -1,6 +1,4 @@
 site_name: "teste"
 site_description: "teste de arquitetura"
-site_name: "abcd"
-site_description: "aaaa"
 plugins:
   - techdocs-core
