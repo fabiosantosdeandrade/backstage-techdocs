@@ -1,8 +1,8 @@
 apiVersion: backstage.io/v1alpha1
 kind: System
 metadata:
-  name: "abcd"
-  description: "aaaa"
+  name: "teste"
+  description: "teste de arquitetura"
   annotations:
     backstage.io/techdocs-ref: dir:.
 spec:
